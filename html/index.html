@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Application Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Job Application Form</h1>
+
+<form id="jobForm" onsubmit="return validateForm()">
+
+    <!-- Personal Details -->
+    <h2>Personal Details</h2>
+
+    <label>Full Name:</label><br>
+    <input type="text" id="name"><br><br>
+
+    <label>Email:</label><br>
+    <input type="text" id="email"><br><br>
+
+    <label>Phone:</label><br>
+    <input type="text" id="phone"><br><br>
+
+    <!-- Education -->
+    <h2>Education</h2>
+
+    <label>Highest Qualification:</label><br>
+    <select id="qualification">
+        <option value="">Select</option>
+        <option>Bachelor's</option>
+        <option>Master's</option>
+        <option>PhD</option>
+    </select><br><br>
+
+    <!-- Experience -->
+    <h2>Work Experience</h2>
+
+    <label>Years of Experience:</label><br>
+    <input type="number" id="experience"><br><br>
+
+    <!-- Gender -->
+    <label>Gender:</label><br>
+    <input type="radio" name="gender" value="male"> Male
+    <input type="radio" name="gender" value="female"> Female
+    <br><br>
+
+    <!-- Password -->
+    <label>Password:</label><br>
+    <input type="password" id="password"><br><br>
+
+    <button type="submit">Submit</button>
+
+</form>
+
+<p id="error" style="color:red;"></p>
+
+<script src="script.js"></script>
+
+</body>
+</html>
